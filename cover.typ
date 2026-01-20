@@ -8,5 +8,5 @@
 #align(center + horizon, block[
   #set text(size: 1.2em)
   Soklynin Nou \
-  Fall 2025
+  Spring 2026
 ])
