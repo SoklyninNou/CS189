@@ -52,7 +52,7 @@
 #include "lectures/lecture-1.typ"
 #linebreak()
 
-#topic("", "2", "1/22")
+#topic("Data Tools", "2", "1/22")
 #include "lectures/lecture-2.typ"
 #linebreak()
 
