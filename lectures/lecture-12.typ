@@ -62,7 +62,9 @@ Intuitively, this means that the steps of gradient descent are as follows:
 2. Pick lowest error neighboring point, usually opposite way of the gradient, as current optimal
 3. repeat until all the neighbor's error are larger than the current optimal or very little change
 
-$Delta w_(tau - 1)$ is usually defined as $eta Delta E(w_(tau - 1))$, where $eta in [0, 1]$ is the learning rate of the model. The *Learning Rate* can be though of as the distance we move in the optimal direction. Picking a learning rate is key because a rate too large will over shoot the solution while a rate too small will take too many iterations.
+$Delta w_(tau - 1)$ is usually defined as $eta Delta E(w_(tau - 1))$, where $eta in [0, 1]$ is the learning rate of the model. The *Learning Rate* can be though of as the distance we move in the optimal direction. Picking a learning rate is key because a rate too large will over shoot the solution while a rate too small will take too many iterations. Usaully, the learning rate is chosen to be on the smaller side. a very large learning rate can actually oscillate and diverge
+
+The family of functions where gradient always finds the global minimum is a convex function _[Refer back to Convex Functions in EECS127 notes if needed]_.
 
 == Training Error vs. Validation Error
 When training our model using gradient decent, the more iterations we go through, the lower our training error. But at a certain point, our validation error will increase. This is because our model is over-fitted, so it is unable to generalize to the test set.

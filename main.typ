@@ -56,59 +56,59 @@
 #include "lectures/lecture-2.typ"
 #linebreak()
 
-#topic("", "3", "1/27")
+#topic("Mechanics, Terminology, and Techniques", "3", "1/27")
 #include "lectures/lecture-3.typ"
 #linebreak()
 
-#topic("", "4", "1/29")
+#topic("K-Means and Probability", "4", "1/29")
 #include "lectures/lecture-4.typ"
 #linebreak()
 
-#topic("", "5", "2/03")
+#topic("Density Estimation and Gaussian Mixture Model", "5", "2/03")
 #include "lectures/lecture-5.typ"
 #linebreak()
 
-#topic("", "6", "2/05")
+#topic("Multivariate Gaussians & Mixture of Gaussians", "6", "2/05")
 #include "lectures/lecture-6.typ"
 #linebreak()
 
-#topic("", "7", "2/10")
+#topic("Linear Regression", "7", "2/10")
 #include "lectures/lecture-7.typ"
 #linebreak()
 
-#topic("", "8", "2/12")
+#topic("Linear Regression (2)", "8", "2/12")
 #include "lectures/lecture-8.typ"
 #linebreak()
 
-#topic("", "9", "2/17")
+#topic("Bias-Variance Trade-off", "9", "2/17")
 #include "lectures/lecture-9.typ"
 #linebreak()
 
-#topic("", "10", "2/19")
+#topic("Logistic Regression (1)", "10", "2/19")
 #include "lectures/lecture-10.typ"
 #linebreak()
 
-#topic("", "11", "2/24")
+#topic("Logistic Regression (2)", "11", "2/24")
 #include "lectures/lecture-11.typ"
 #linebreak()
 
-#topic("", "12", "2/26")
+#topic("Optimization and Gradient Descent", "12", "2/26")
 #include "lectures/lecture-12.typ"
 #linebreak()
 
-#topic("", "13", "03/03")
+#topic("Adam and Stochastic Gradient Descent", "13", "03/03")
 #include "lectures/lecture-13.typ"
 #linebreak()
 
-#topic("", "14", "03/05")
+#topic("MLE, MAP and Bias-Variance Trade-off", "14", "03/05")
 #include "lectures/lecture-14.typ"
 #linebreak()
 
-#topic("", "15", "03/10")
+#topic("Learning with Gradient Descent", "15", "03/10")
 #include "lectures/lecture-15.typ"
 #linebreak()
 
-#topic("", "16", "03/12")
+#topic("Entropy, Information and Logistic Regression", "16", "03/12")
 #include "lectures/lecture-16.typ"
 #linebreak()
 
